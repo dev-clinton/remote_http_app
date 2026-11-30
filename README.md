@@ -1,17 +1,23 @@
-# remote_http_app
 
-A new Flutter project.
+# Remote HTTP App
 
-## Getting Started
+A Flutter application demonstrating HTTP GET and POST requests using the JSONPlaceholder REST API.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Fetch posts using HTTP GET.
+- Create posts using HTTP POST.
+- Display posts using FutureBuilder.
+- Loading indicator and error handling.
+- Success and error SnackBar messages.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## App Screenshot
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Remote HTTP App Screenshot](remote_http_app_screenshot.png)
+
+## Technologies Used
+
+- Flutter
+- Dart
+- HTTP Package
+- JSONPlaceholder API
